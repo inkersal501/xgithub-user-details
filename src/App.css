@@ -1,0 +1,123 @@
+#root {
+  max-width: 100%;
+  margin: 0px ;
+  padding: 0px;
+  /* text-align: center; */
+}
+ 
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  width: 900px;
+  background: white;
+  border-radius: 16px;
+  padding: 32px 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+h1 {
+  text-align: center;
+  margin: 0;
+  font-size: 28px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #6b7280;
+  margin-top: 6px;
+}
+
+.search-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  background: #3a3a3a;
+  color: white;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: #bdbdbd;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 0 22px;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.error {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 16px;
+  text-align: center;
+}
+
+.empty {
+  text-align: center;
+  color: #6b7280;
+  margin-top: 20px;
+}
+
+.profile {
+  display: flex;
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.profile img {
+  width: 120px;
+  border-radius: 50%;
+}
+
+.details h2 {
+  margin: 0;
+}
+
+.details span {
+  color: #6b7280;
+  font-weight: normal;
+}
+
+.stats {
+  display: flex;
+  gap: 16px;
+  margin: 14px 0;
+}
+
+.stats span {
+  background: #f3f4f6;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 14px;
+}
+
+.meta a {
+  color: #2563eb;
+  text-decoration: none;
+}
